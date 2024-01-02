@@ -1,1 +1,5 @@
-test
+Tinder For Reuse was developed to showcase a new platform facilitating the reuse and recycling of reclaimable building elements. As future work, especially regarding a production version, we would like to address the following points:
+
+- **Authentication:** Presently, there is no restriction on the upload and editing of data. Authentication is necessary to properly manage reclaimable building elements, collectors, and contractors in a production version. However, the fundamental question that needs answering first is which user should be responsible for uploading and updating what data.
+- **Expanding the Limits of Uploading Reusable Building Components:** Currently, our system exclusively accepts a particular Excel file format for uploading items, with strict requirements for the content of each cell. To enhance user flexibility, we propose enabling support for multiple file formats, user-friendly error handling, and empowering users to map the file's columns to the database schema.
+- **Achieving and Maintaining Critical Mass:** Implementing lock-in effects is essential to ensure the application's success. We must attain a critical mass of users to make the application truly useful and keep a constant user base. Therefore, we must incorporate lock-in effects to discourage users from switching to other platforms.
